@@ -6,6 +6,8 @@ A multilingual language-learning app. Select or draw a box around any content on
 
 ## Download
 
+Website: [www.quipjot.com](https://www.quipjot.com)
+
 Get the latest build from the [Releases](https://github.com/jinzoutu/quipjot-releases/releases) page.
 
 ## Features
